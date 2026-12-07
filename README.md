@@ -14,4 +14,4 @@ changed.
 
 ## License
 
-Apache-2.0 — see [LICENSE](./web/LICENSE).
+Apache-2.0 — see [LICENSE](./LICENSE).
