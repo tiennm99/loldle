@@ -753,7 +753,7 @@
         "title": "the Grand Duelist",
         "resource": "Mana",
         "genre": "Fighter,Assassin",
-        "skinCount": 100,
+        "skinCount": 101,
         "image": {
             "full": "Fiora.png",
             "sprite": "champion1.png",
@@ -1039,7 +1039,7 @@
         "title": "the Blade Dancer",
         "resource": "Mana",
         "genre": "Fighter,Assassin",
-        "skinCount": 73,
+        "skinCount": 74,
         "image": {
             "full": "Irelia.png",
             "sprite": "champion1.png",
@@ -1083,7 +1083,7 @@
         "title": "the Storm's Fury",
         "resource": "Mana",
         "genre": "Support,Mage",
-        "skinCount": 74,
+        "skinCount": 75,
         "image": {
             "full": "Janna.png",
             "sprite": "champion1.png",
@@ -1939,7 +1939,7 @@
         "title": "the Tidecaller",
         "resource": "Mana",
         "genre": "Support,Mage",
-        "skinCount": 68,
+        "skinCount": 77,
         "image": {
             "full": "Nami.png",
             "sprite": "champion2.png",
@@ -2445,7 +2445,7 @@
         "title": "the Exile",
         "resource": "None",
         "genre": "Fighter,Assassin",
-        "skinCount": 73,
+        "skinCount": 83,
         "image": {
             "full": "Riven.png",
             "sprite": "champion3.png",
@@ -2819,7 +2819,7 @@
         "title": "the Starchild",
         "resource": "Mana",
         "genre": "Support,Mage",
-        "skinCount": 72,
+        "skinCount": 73,
         "image": {
             "full": "Soraka.png",
             "sprite": "champion4.png",
@@ -3391,7 +3391,7 @@
         "title": "the Relentless Storm",
         "resource": "Mana",
         "genre": "Fighter,Tank",
-        "skinCount": 37,
+        "skinCount": 46,
         "image": {
             "full": "Volibear.png",
             "sprite": "champion5.png",
@@ -3567,7 +3567,7 @@
         "title": "Shepherd of Souls",
         "resource": "Mana",
         "genre": "Fighter,Tank",
-        "skinCount": 59,
+        "skinCount": 68,
         "image": {
             "full": "Yorick.png",
             "sprite": "champion5.png",
