@@ -2,8 +2,9 @@ name: Update champions data
 
 on:
   schedule:
-    # Every Thursday at 06:00 UTC (day after Riot's Wednesday patch)
-    - cron: "0 6 * * 4"
+    # Every Thursday at 00:00 UTC. Data Dragon publishes a new patch on
+    # Tuesday or Wednesday, 19:00-23:00 UTC, so this runs after it.
+    - cron: "0 0 * * 4"
   workflow_dispatch:
 
 permissions:
